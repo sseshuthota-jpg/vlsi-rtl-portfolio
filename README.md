@@ -136,9 +136,9 @@ gtkwave sim\design.vcd
 
 ## Contact
 
-- GitHub: https://github.com/YOUR_USERNAME/vlsi-rtl-portfolio
-- LinkedIn: https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME
-- Email: your_email@example.com
+- GitHub:(https://github.com/sseshuthota-jpg/vlsi-rtl-portfolio/edit/main/README.md)
+- LinkedIn: linkedin.com/in/naga-seshu-thota-62ba202b
+- Email: sseshuthota@gmail.com
 
 ## License
 
